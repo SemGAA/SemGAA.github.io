@@ -16,9 +16,11 @@
       ul { margin: 5px 0 0; padding-left: 16px; }
       li { margin: 2px 0; }
       .page { min-height: auto; }
-      .top { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 18px; align-items: start; }
+      .top { display: flex; justify-content: space-between; align-items: flex-start; }
+      .title { width: 61%; min-width: 0; }
       .title p { color: #334155; font-size: 13.4px; margin-top: 5px; }
-      .contacts { color: #374151; display: grid; font-size: 9.4px; gap: 3px; justify-items: end; line-height: 1.25; text-align: right; }
+      .contacts { color: #374151; width: 35%; font-size: 9.4px; line-height: 1.45; text-align: right; }
+      .contacts div { margin-bottom: 3px; }
       .summary { color: #1f2937; font-size: 11.6px; margin-top: 11px; }
       .skills { display: flex; flex-wrap: wrap; gap: 5px; }
       .skills span { background: #f1f5f9; border: 1px solid #dbe4ef; border-radius: 4px; padding: 3px 6px; }
@@ -35,17 +37,16 @@
           <h1>Семён Пазуха</h1>
           <p>Junior PHP/Laravel Developer</p>
           <p class="summary">
-            Ищу удалённую Junior / Intern позицию. Ожидаемый доход - от 20 000 рублей.
-            Усть-Катав, Россия. Выпускник специальности «Информационные системы». Фокус на Laravel, Livewire, SQL, ролях, маршрутах согласования и внутренних бизнес-системах.
+            Ищу первую работу или стажировку. Рассматриваю удалённый формат и переезд.
+            Выпускник УКИТТ, первый курс ЮУрГУ. Фокус на Laravel, Livewire, SQL, ролях, маршрутах согласования и внутренних бизнес-системах.
           </p>
         </div>
         <div class="contacts">
-          <div><strong>Портфолио:</strong> semgaa.github.io</div>
-          <div><strong>GitHub:</strong> github.com/SemGAA</div>
-          <div><strong>Почта:</strong> pazukha.sema@mail.ru</div>
-          <div><strong>Telegram:</strong> @HelpHelsing</div>
-          <div><strong>Город:</strong> Усть-Катав, Россия</div>
-          <div><strong>Дата рождения:</strong> 05.12.2006</div>
+          <div><strong>Портфолио:</strong> <a href="https://semgaa.github.io/">semgaa.github.io</a></div>
+          <div><strong>GitHub:</strong> <a href="https://github.com/SemGAA">github.com/SemGAA</a></div>
+          <div><strong>Почта:</strong> <a href="mailto:pazukha.sema@mail.ru">pazukha.sema@mail.ru</a></div>
+          <div><strong>Telegram:</strong> <a href="https://t.me/HelpHelsing">@HelpHelsing</a></div>
+          <div><strong>Город:</strong> Челябинск, Россия</div>
         </div>
       </section>
 
@@ -55,7 +56,7 @@
           <h3>УКИТТ</h3>
           <span class="project__stack">Информационные системы</span>
         </div>
-        <p class="muted">2022-2026. Среднее профессиональное образование. Планирую продолжить обучение в УУНИТ по направлению программирования.</p>
+        <p class="muted">2022–2026. Среднее профессиональное образование. Сейчас учусь на первом курсе ЮУрГУ.</p>
       </article>
 
       <h2>Стек</h2>
@@ -79,14 +80,14 @@
           <li>Проектирую сущности, роли, статусы и связи в БД под прикладные сценарии.</li>
           <li>Собираю формы, таблицы, фильтры, пагинацию и карточки записей на Laravel / Livewire.</li>
           <li>Подготавливаю демонстрационный доступ, seeders и README, чтобы проект можно было быстро проверить.</li>
-          <li>Проверяю проект тестами и не публикую `.env`, сборочные артефакты и личные данные.</li>
+          <li>В команде ЮУрГУ делаем поиск чертежей для предприятий. Проверяю свои проекты тестами.</li>
         </ul>
       </article>
 
       <h2>Проекты</h2>
       <article class="project">
         <div class="project__head">
-          <h3>EDO Portal</h3>
+          <h3><a href="https://github.com/SemGAA/edo-portal">EDO Portal</a></h3>
           <span class="project__stack">Laravel 10, Livewire 2, SQL</span>
         </div>
         <p class="muted">Корпоративная система электронного документооборота с ролями, журналом действий и журналом документов.</p>
@@ -101,7 +102,7 @@
 
       <article class="project">
         <div class="project__head">
-          <h3>Cinema Notes</h3>
+          <h3><a href="https://github.com/SemGAA/Program_kinp">Cinema Notes</a></h3>
           <span class="project__stack">Laravel API, серверная логика</span>
         </div>
         <p class="muted">Мобильный проект с собственной серверной логикой для аккаунтов, комнат, заметок и продуктовых сценариев.</p>
@@ -124,7 +125,7 @@
       <h2>Дополнительный опыт</h2>
       <article class="project">
         <div class="project__head">
-          <h3>Minecraft Meteor Mod</h3>
+          <h3><a href="https://github.com/SemGAA/minecraft-meteor-mod">Minecraft Meteor Mod</a></h3>
           <span class="project__stack">Java, Forge</span>
         </div>
         <p class="muted">Дополнительный Java-проект с событийной логикой, сущностью метеорита и клиент-серверным поведением.</p>
